@@ -1,10 +1,10 @@
-## Results Response
+**## Results Response**
 If the search produces results, the search returns a response containing one or more records. The data structure and field definitions are found in section Data Dictionary below.
 
 Results Responses may or may not be billable, according to rules described under Billable Queries above. The results may contain full name, address and phone number data, or only part of these depending on what data are associated with the input parameters in the Yellowpages contact database. For example, a reverse phone search may return a name and address or just a name; a reverse address search may return name and phone or just a name, etc.
 The number of results returned is limited based on search results and on the type of query which was requested. All search types by default will return up to 20 results. If more results are needed, the API key can be configured to return additional results, up to 60 for find_business searches and up to 300 for all other search types.
 
-## No Results Response
+**## No Results Response**
 If the search does not produce any results, the search returns a response that specifies no results were found. The default XML format response is described below. See the section on optional JSON output for an illustration of how this might differ if optional JSON output format was requested.
 
 Example, given the following search query for someone with the non-existent last name of "zzzzzz":
