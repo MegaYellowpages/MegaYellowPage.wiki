@@ -1,4 +1,4 @@
-**## Results Response**
+**# Results Response****
 If the search produces results, the search returns a response containing one or more records. The data structure and field definitions are found in section Data Dictionary below.
 
 Results Responses may or may not be billable, according to rules described under Billable Queries above. The results may contain full name, address and phone number data, or only part of these depending on what data are associated with the input parameters in the Yellowpages contact database. For example, a reverse phone search may return a name and address or just a name; a reverse address search may return name and phone or just a name, etc.
