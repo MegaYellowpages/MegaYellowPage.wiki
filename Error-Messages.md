@@ -1,4 +1,4 @@
-# Common Error Messages
+# Error Messages
 Error messages are intended to be self explanatory. Here are some of the common error messages.
 **Invalid or Inactive API key:**KEYVAL - indicates that an invalid KEYVAL has been passed to WPAPI. Since an API_KEY takes about 10 minutes to activate, this can occur on first use of the WPAPI if less than 10 minutes has elapsed between registering for the API_KEY and first attempt at using it. Other common causes include a typo or transposition when entering the KEYVAL.
 API key is required to use this API - indicates that the api_key parameter was entirely missing from the WPAPI call made.  To correct this error add
