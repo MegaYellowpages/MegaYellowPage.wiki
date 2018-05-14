@@ -1,13 +1,15 @@
-# **Find Person Syntax & Parameters**
-Finds contact information for a person, based on name and location.
+
+# **Finds contact information for a person, based on name and location.**
 	https://api.Yellowpages.com/find_person/1.1/?parameter_list;api_key=KEYVAL
 # **Syntax**
 Where parameter_list signifies one or more parameter=value entries separated by semicolons and KEYVAL is the API key value you received when you registered.
 
 #  **Parameters**
+***
+**Parameters can appear in any order. Parameter names are case-sensitive; parameter values case-insensitive. For example "lastname=smith" matches "Smith", but "Lastname=smith" is not a valid parameter assignment, since the parameter name is (all lower case) lastname and not (capitalized) Lastname.**
 
 ***
-Parameters can appear in any order. Parameter names are case-sensitive; parameter values case-insensitive. For example "lastname=smith" matches "Smith", but "Lastname=smith" is not a valid parameter assignment, since the parameter name is (all lower case) lastname and not (capitalized) Lastname.
+
 
 Parameter	Required?	Notes	Example
 firstname	no		firstname=robert
