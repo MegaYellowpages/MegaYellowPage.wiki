@@ -1,7 +1,7 @@
-## Error Response Codes
+# ## Error Response Codes
 The following error response codes are delivered within the above error payloads:
 
-HTTP Response	Type	Code	Message	Description
+HTTP Response |	Type  |  Code	| Message Description
 
 * 200			The API responded successfully
 * 400	error	Error	The method is invalid	The method you attempted to invoke does not exist
